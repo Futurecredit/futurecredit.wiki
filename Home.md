@@ -1,0 +1,10 @@
+Welcome to the futurecredit wiki!
+![Advanced Decentralized Finance (DeFi) and Artificial Intelligence (AI)_01](https://github.com/user-attachments/assets/d1219d35-c126-4940-b570-53134d01c68e)
+![Advanced Decentralized Finance (DeFi) and Artificial Intelligence (AI)_02](https://github.com/user-attachments/assets/f8c12dd8-54b1-4cf5-ba21-17e644b759d4)
+![Advanced Decentralized Finance (DeFi) and Artificial Intelligence (AI)_03](https://github.com/user-attachments/assets/9edbc361-3db6-4c4c-b420-3763cd406d99)
+![Advanced Decentralized Finance (DeFi) and Artificial Intelligence (AI)_04](https://github.com/user-attachments/assets/8b71ba39-459b-46e0-a81f-be7c08638653)
+![Advanced Decentralized Finance (DeFi) and Artificial Intelligence (AI)_05](https://github.com/user-attachments/assets/bbd8f4b3-d631-4474-a51a-587b45755669)
+![Advanced Decentralized Finance (DeFi) and Artificial Intelligence (AI)_06](https://github.com/user-attachments/assets/21a82fb0-71d2-49ba-b0ed-d2a6d67edeff)
+![Advanced Decentralized Finance (DeFi) and Artificial Intelligence (AI)_07](https://github.com/user-attachments/assets/6c7e5485-18ae-480d-8358-84aadf2dc30c)
+![Advanced Decentralized Finance (DeFi) and Artificial Intelligence (AI)_08](https://github.com/user-attachments/assets/f9a67536-555d-4117-861f-ac5e08e0efc9)
+![Advanced Decentralized Finance (DeFi) and Artificial Intelligence (AI)_09](https://github.com/user-attachments/assets/10fbdc60-1b1f-4833-9667-bdb85edc9cec)
